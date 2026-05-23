@@ -1,16 +1,30 @@
 #include<iostream>
 using namespace std;
 
-int fib(int n, int a, int b)
+void fib(int n)
 {
     if (n == 1)
     {
-        return a;
+        cout << 0;
+    }
+
+    else if (n == 2)
+    {
+        cout << 1;
     }
 
     else
     {
-        return fib(n - 1, b, b + a);
+        int a = 0, b = 1, temp;
+        cout << a << endl << b << endl;
+        
+        for (int i = 2; i < n; i++)
+        {
+            temp = a;
+            a = b;
+            b = temp + b;
+            cout << b << endl;
+        }
     }
 }
 
@@ -22,6 +36,6 @@ int main()
     cout << "n: ";
     cin >> n;
     
-    cout << fib(n, 0, 1);
+    fib(n);
     return 0;
 }
