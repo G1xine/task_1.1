@@ -17,11 +17,11 @@ int fib(int n, int a, int b)
 int main()
 {
     cout << "Hello, world!" << endl;
-    
+
     int n;
     cout << "n: ";
     cin >> n;
     
-    cout << fib(n, 1, 1);
+    cout << fib(n, 0, 1);
     return 0;
 }
